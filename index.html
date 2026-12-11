@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Geethu Suresh K, frontend developer in Trivandrum.">
+    <title>Geethu Suresh K | Frontend Developer</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <symbol id="i-code" viewBox="0 0 24 24">
+            <path d="M8 6l-6 6 6 6M16 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-layout" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18M9 9v12" />
+        </symbol>
+        <symbol id="i-server" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="7" rx="2" />
+            <rect x="3" y="14" width="18" height="7" rx="2" />
+            <path d="M7 6.5h.01M7 17.5h.01" />
+        </symbol>
+        <symbol id="i-db" viewBox="0 0 24 24">
+            <ellipse cx="12" cy="5" rx="8" ry="3" />
+            <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
+        </symbol>
+        <symbol id="i-tool" viewBox="0 0 24 24">
+            <path
+                d="M14.5 6.5a4 4 0 0 0 5 5L11 20a2.1 2.1 0 0 1-3-3l8.5-8.500M14.500 6.500a4 4 0 0 1 4-4l-2 3 2 2 3-2a4 4 0 0 1-2 4" />
+        </symbol>
+        <symbol id="i-cpu" viewBox="0 0 24 24">
+            <rect x="6" y="6" width="12" height="12" rx="2" />
+            <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+        </symbol>
+        <symbol id="i-cart" viewBox="0 0 24 24">
+            <circle cx="9" cy="20" r="1.5" />
+            <circle cx="18" cy="20" r="1.5" />
+            <path d="M2 3h3l3 12h11l3-8H6" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24">
+            <rect x="7" y="2" width="10" height="20" rx="2" />
+            <path d="M11 18h2" />
+        </symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24">
+            <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+        </symbol>
+        <symbol id="i-bolt" viewBox="0 0 24 24">
+            <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M21 21l-5-5" />
+        </symbol>
+        <symbol id="i-form" viewBox="0 0 24 24">
+            <rect x="4" y="3" width="16" height="18" rx="2" />
+            <path d="M8 8h8M8 12h8M8 16h4" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3 7l9 6 9-6" />
+        </symbol>
+        <symbol id="i-call" viewBox="0 0 24 24">
+            <path d="M5 3h4l2 5-3 2a13 13 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24">
+            <path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z" />
+            <circle cx="12" cy="10" r="2.5" />
+        </symbol>
+        <symbol id="i-download" viewBox="0 0 24 24">
+            <path d="M12 3v12M7 11l5 5 5-5M4 21h16" />
+        </symbol>
+        <symbol id="i-git" viewBox="0 0 24 24">
+            <circle cx="6" cy="5" r="2.5" />
+            <circle cx="6" cy="19" r="2.5" />
+            <circle cx="18" cy="8" r="2.5" />
+            <path d="M6 7.500v9M18 10.500c0 4-6 4-11 6" />
+        </symbol>
+        <symbol id="i-link" viewBox="0 0 24 24">
+            <path d="M7 17L17 7M8 7h9v9" />
+        </symbol>
+        <symbol id="i-up" viewBox="0 0 24 24">
+            <path d="M12 20V5M6 11l6-6 6 6" />
+        </symbol>
+        <symbol id="i-cap" viewBox="0 0 24 24">
+            <path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5" />
+        </symbol>
+        <symbol id="i-award" viewBox="0 0 24 24">
+            <circle cx="12" cy="9" r="6" />
+            <path d="M9 14l-2 8 5-3 5 3-2-8" />
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4 3.500-6 8-6s8 2 8 6" />
+        </symbol>
+    </svg>
+    <div class="loader" aria-hidden="true">
+        <p><span id="percent">0</span>%</p><i></i>
+    </div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
+    <header class="header">
+        <a href="#home" class="logo">Geethu Suresh<span>.</span></a>
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"
+            aria-controls="menu"><i></i><i></i></button>
+        <div class="menu" id="menu">
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <a class="btn btn-ghost" href="https://github.com/Geethusuresh093" target="_blank" rel="noopener"><svg
+                        class="icon" aria-hidden="true">
+                        <use href="#i-git" />
+                    </svg>GitHub</a>
+                <a class="btn btn-lime" href="#contact"><svg class="icon" aria-hidden="true">
+                        <use href="#i-mail" />
+                    </svg>Hire me</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero dark">
+            <canvas id="network" aria-hidden="true"></canvas>
+            <div class="inner hero-grid">
+                <div>
+                    <p class="status"><i></i>Frontend developer </p>
+                    <h1><span class="line"><span>Geethu</span></span><span class="line"><span>Suresh K</span></span>
+                    </h1>
+                    <p class="typing">I build <span id="typed">e-commerce stores</span></p>
+                    <p class="intro">Responsive, fast websites for retail and business clients, based in Trivandrum.</p>
+                    <div class="buttons">
+                        <a class="btn btn-lime" href="#projects"><svg class="icon" aria-hidden="true">
+                                <use href="#i-grid" />
+                            </svg>See my projects</a>
+                        <a class="btn btn-ghost" href="https://www.linkedin.com/in/geethu-sureshk-7514a3388" target="_blank" rel="noopener"><svg class="icon"
+                                aria-hidden="true">
+                                <use href="#i-user" />
+                            </svg>View LinkedIn</a>
+                    </div>
+                </div>
+                <div class="portrait tilt">
+                    <span class="float f1"><svg class="icon" aria-hidden="true">
+                            <use href="#i-code" />
+                        </svg></span><span class="float f2"><svg class="icon" aria-hidden="true">
+                            <use href="#i-layout" />
+                        </svg></span><span class="float f3"><svg class="icon" aria-hidden="true">
+                            <use href="#i-bolt" />
+                        </svg></span><span class="float f4"><svg class="icon" aria-hidden="true">
+                            <use href="#i-git" />
+                        </svg></span>
+                    <div class="photo"><span>GS</span><img src="images/portfolio.png" alt="Geethu Suresh K"
+                            onerror="this.remove()"></div>
+                </div>
+            </div>
+            <div class="ticker" aria-hidden="true">
+                <div></div>
+            </div>
+        </section>
+
+        <section id="about" class="light">
+            <div class="inner split">
+                <h2>About me</h2>
+                <div class="reveal">
+                    <p class="lead">I'm a frontend developer who turns design mockups into fast, responsive websites.
+                    </p>
+                    <p>My background is full stack, with Python and Django behind the scenes. I care about clean
+                        structure, quick loading and layouts that hold up on every screen.</p>
+                    <dl class="facts">
+                        <div>
+                            <dt>Location</dt>
+                            <dd>Trivandrum, Kerala</dd>
+                        </div>
+                        <div>
+                            <dt>Current role</dt>
+                            <dd>Frontend Developer</dd>
+                        </div>
+                        <div>
+                            <dt>Focus</dt>
+                            <dd>E-commerce and catalogs</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <div class="stats dark">
+            <div class="inner">
+                <div class="reveal"><svg class="icon" aria-hidden="true">
+                        <use href="#i-grid" />
+                    </svg><b data-count="6">6</b><span>website projects</span></div>
+                <div class="reveal"><svg class="icon" aria-hidden="true">
+                        <use href="#i-user" />
+                    </svg><b data-count="2">2</b><span>developer roles</span></div>
+                <div class="reveal"><svg class="icon" aria-hidden="true">
+                        <use href="#i-code" />
+                    </svg><b data-count="4">4</b><span>programming languages</span></div>
+                <div class="reveal"><svg class="icon" aria-hidden="true">
+                        <use href="#i-cpu" />
+                    </svg><b data-count="8">8</b><span>frameworks and libraries</span></div>
+            </div>
+        </div>
+
+        <section id="services" class="grey">
+            <div class="inner">
+                <h2>What I do</h2>
+                <div class="services">
+                    <article class="service reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-cart" />
+                        </svg>
+                        <h3>E-commerce websites</h3>
+                        <p>Storefronts with category galleries and clear paths to each product.</p>
+                    </article>
+                    <article class="service reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-phone" />
+                        </svg>
+                        <h3>Responsive design</h3>
+                        <p>Layouts that stay stable on phones, tablets and desktops.</p>
+                    </article>
+                    <article class="service reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-grid" />
+                        </svg>
+                        <h3>Product catalogs</h3>
+                        <p>Showcases for retail and business ranges, with popup views.</p>
+                    </article>
+                    <article class="service reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-form" />
+                        </svg>
+                        <h3>Forms and enquiries</h3>
+                        <p>Accessible contact and request forms with validation in the browser.</p>
+                    </article>
+                    <article class="service reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-bolt" />
+                        </svg>
+                        <h3>Speed optimisation</h3>
+                        <p>Lazy loading and modern image formats to cut page load time.</p>
+                    </article>
+                    <article class="service reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-search" />
+                        </svg>
+                        <h3>SEO-friendly structure</h3>
+                        <p>Semantic markup that helps search engines read your content.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="light">
+            <div class="inner">
+                <h2>Skills</h2>
+                <div class="skill-grid">
+                    <article class="skill reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-code" />
+                        </svg>
+                        <h3>Languages</h3>
+                        <ul class="tags">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>Python</li>
+                        </ul>
+                    </article>
+                    <article class="skill reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-layout" />
+                        </svg>
+                        <h3>Frontend</h3>
+                        <ul class="tags">
+                            <li>React.js</li>
+                            <li>Tailwind CSS</li>
+                            <li>Bootstrap</li>
+                            <li>Responsive web design</li>
+                        </ul>
+                    </article>
+                    <article class="skill reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-server" />
+                        </svg>
+                        <h3>Backend</h3>
+                        <ul class="tags">
+                            <li>Django</li>
+                            <li>Node.js</li>
+                            <li>Celery</li>
+                            <li>NumPy</li>
+                            <li>Pandas</li>
+                        </ul>
+                    </article>
+                    <article class="skill reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-db" />
+                        </svg>
+                        <h3>Data and APIs</h3>
+                        <ul class="tags">
+                            <li>MySQL</li>
+                            <li>REST API</li>
+                            <li>JSON</li>
+                        </ul>
+                    </article>
+                    <article class="skill reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-tool" />
+                        </svg>
+                        <h3>Tools</h3>
+                        <ul class="tags">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>VS Code</li>
+                            <li>MS Word</li>
+                            <li>Excel</li>
+                            <li>PowerPoint</li>
+                        </ul>
+                    </article>
+                    <article class="skill reveal"><svg class="icon big" aria-hidden="true">
+                            <use href="#i-cpu" />
+                        </svg>
+                        <h3>Fundamentals</h3>
+                        <ul class="tags">
+                            <li>OOP</li>
+                            <li>Data structures</li>
+                            <li>Algorithms</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="dark">
+            <div class="inner">
+                <h2>Experience</h2>
+                <div class="roles">
+                    <article class="role now">
+                        <div class="role-side">
+                            <p class="role-year" aria-hidden="true">2026</p>
+                            <p class="role-when">January 2026 to present</p>
+                            <h3>Frontend Developer</h3>
+                            <p class="role-where"><svg class="icon" aria-hidden="true">
+                                    <use href="#i-pin" />
+                                </svg>Loon Technologies, Kozhikode</p>
+                        </div>
+                        <ul class="role-tiles">
+                            <li><svg class="icon" aria-hidden="true">
+                                    <use href="#i-cart" />
+                                </svg><span>Build and deploy responsive e-commerce platforms and product catalogs</span>
+                            </li>
+                            <li><svg class="icon" aria-hidden="true">
+                                    <use href="#i-layout" />
+                                </svg><span>Turn design mockups into production-ready interfaces for retail and
+                                    B2B</span></li>
+                            <li><svg class="icon" aria-hidden="true">
+                                    <use href="#i-bolt" />
+                                </svg><span>Reduced mobile page latency with lazy loading and modern image
+                                    formats</span></li>
+                            <li><svg class="icon" aria-hidden="true">
+                                    <use href="#i-phone" />
+                                </svg><span>Built state-persistent galleries and fixed cross-device layout issues</span>
+                            </li>
+                        </ul>
+                    </article>
+                    <article class="role before">
+                        <div class="role-side">
+                            <p class="role-year" aria-hidden="true">2025</p>
+                            <p class="role-when">May 2025 to November 2025</p>
+                            <h3>Full Stack Developer Intern</h3>
+                            <p class="role-where"><svg class="icon" aria-hidden="true">
+                                    <use href="#i-pin" />
+                                </svg>One Team, Thiruvananthapuram</p>
+                        </div>
+                        <ul class="role-tiles">
+                            <li><svg class="icon" aria-hidden="true">
+                                    <use href="#i-code" />
+                                </svg><span>Delivered training on Python, Django, HTML, CSS and MySQL</span></li>
+                            <li><svg class="icon" aria-hidden="true">
+                                    <use href="#i-user" />
+                                </svg><span>Mentored trainees and guided them through projects</span></li>
+                            <li><svg class="icon" aria-hidden="true">
+                                    <use href="#i-grid" />
+                                </svg><span>Helped students build industry-standard web development projects</span></li>
+                            <li><svg class="icon" aria-hidden="true">
+                                    <use href="#i-form" />
+                                </svg><span>Kept training materials current with industry practices</span></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="grey">
+            <div class="inner">
+                <h2>How I work</h2>
+                <ol class="flow">
+                    <li class="reveal"><span class="num">1</span><span class="step-icon"><svg class="icon big"
+                                aria-hidden="true">
+                                <use href="#i-search" />
+                            </svg></span>
+                        <h3>Understand</h3>
+                        <p>Learn what the business sells and what visitors need to find.</p>
+                    </li>
+                    <li class="reveal"><span class="num">2</span><span class="step-icon"><svg class="icon big"
+                                aria-hidden="true">
+                                <use href="#i-layout" />
+                            </svg></span>
+                        <h3>Turn design into code</h3>
+                        <p>Build the mockup with semantic HTML, CSS and JavaScript.</p>
+                    </li>
+                    <li class="reveal"><span class="num">3</span><span class="step-icon"><svg class="icon big"
+                                aria-hidden="true">
+                                <use href="#i-phone" />
+                            </svg></span>
+                        <h3>Test on devices</h3>
+                        <p>Find and fix layout problems across screen sizes.</p>
+                    </li>
+                    <li class="reveal"><span class="num">4</span><span class="step-icon"><svg class="icon big"
+                                aria-hidden="true">
+                                <use href="#i-bolt" />
+                            </svg></span>
+                        <h3>Optimise and deploy</h3>
+                        <p>Compress, lazy load, clean up the code and publish.</p>
+                    </li>
+                </ol>
+                <div class="terminal reveal">
+                    <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>developer.js</span></div>
+                    <pre><code id="code">const developer = {
+  name: 'Geethu Suresh K',
+  role: 'Frontend Developer',
+  city: 'Trivandrum',
+  stack: ['HTML', 'CSS', 'JavaScript', 'React'],
+  backend: ['Python', 'Django', 'MySQL']
+};</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="light">
+            <div class="inner">
+                <h2>Projects</h2>
+                <div class="pgrid">
+                    <article class="pcard reveal">
+                        <div class="pshot"><img src="images/regal.png" alt="Preview of Regal Aluminium" loading="lazy"><span class="ptag">Catalog</span></div>
+                        <div class="pinfo">
+                            <p class="pno">01</p>
+                            <h3>Regal Aluminium</h3>
+                            <p>Aluminium products catalog</p>
+                            <a class="visit" data-key="regal" href="#projects" aria-label="Visit Regal Aluminium">Visit site <svg class="icon" aria-hidden="true"><use href="#i-link" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="pcard reveal">
+                        <div class="pshot"><img src="images/beesec.png" alt="Preview of Beesec doors and windows" loading="lazy"><span class="ptag">Business site</span></div>
+                        <div class="pinfo">
+                            <p class="pno">02</p>
+                            <h3>Beesec doors and windows</h3>
+                            <p>Doors and windows showcase</p>
+                            <a class="visit" data-key="beesec" href="#projects" aria-label="Visit Beesec doors and windows">Visit site <svg class="icon" aria-hidden="true"><use href="#i-link" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="pcard reveal">
+                        <div class="pshot"><img src="images/okins.png" alt="Preview of Okins Lab" loading="lazy"><span class="ptag">Business site</span></div>
+                        <div class="pinfo">
+                            <p class="pno">03</p>
+                            <h3>Okins Lab</h3>
+                            <p>Lab services website</p>
+                            <a class="visit" data-key="okins" href="#projects" aria-label="Visit Okins Lab">Visit site <svg class="icon" aria-hidden="true"><use href="#i-link" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="pcard reveal">
+                        <div class="pshot"><img src="images/pvs.png" alt="Preview of PVS Language Academy" loading="lazy"><span class="ptag">Education</span></div>
+                        <div class="pinfo">
+                            <p class="pno">04</p>
+                            <h3>PVS Language Academy</h3>
+                            <p>Language academy website</p>
+                            <a class="visit" data-key="pvs" href="#projects" aria-label="Visit PVS Language Academy">Visit site <svg class="icon" aria-hidden="true"><use href="#i-link" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="pcard reveal">
+                        <div class="pshot"><img src="images/loon.png" alt="Preview of Loon Technologies" loading="lazy"><span class="ptag">Business site</span></div>
+                        <div class="pinfo">
+                            <p class="pno">05</p>
+                            <h3>Loon Technologies</h3>
+                            <p>Company website</p>
+                            <a class="visit" data-key="loon" href="#projects" aria-label="Visit Loon Technologies">Visit site <svg class="icon" aria-hidden="true"><use href="#i-link" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="pcard reveal">
+                        <div class="pshot"><img src="images/wpc.png" alt="Preview of Woodlook tradingco" loading="lazy"><span class="ptag">E-commerce</span></div>
+                        <div class="pinfo">
+                            <p class="pno">06</p>
+                            <h3>Woodlook tradingco</h3>
+                            <p>Trading company catalog</p>
+                            <a class="visit" data-key="woodlook" href="#projects" aria-label="Visit Woodlook tradingco">Visit site <svg class="icon" aria-hidden="true"><use href="#i-link" /></svg></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="grey">
+            <div class="inner">
+                <h2>Education</h2>
+                <div class="campus">
+                    <article class="study left reveal">
+                        <p class="study-year">2024</p>
+                        <h3>BSc Mathematics</h3>
+                        <p>VTM NSS College, Dhanuvachapuram</p>
+                        <p class="study-when"><svg class="icon" aria-hidden="true">
+                                <use href="#i-cap" />
+                            </svg>September 2021 to April 2024</p>
+                    </article>
+                    <div class="hub"><svg class="cap-art" viewBox="0 0 200 200" aria-hidden="true">
+                            <circle class="orbit-a" cx="100" cy="100" r="92" />
+                            <circle class="orbit-b" cx="100" cy="100" r="72" />
+                            <circle cx="100" cy="100" r="54" fill="#0a0a0a" />
+                            <g class="hat">
+                                <path d="M100 68l52 22-52 22-52-22z" fill="#c9f227" />
+                                <path d="M72 105v20c14 12 42 12 56 0v-20l-28 12z" fill="#fff" />
+                                <path d="M146 93v32" stroke="#c9f227" stroke-width="3" />
+                                <circle cx="146" cy="129" r="6" fill="#c9f227" />
+                            </g>
+                        </svg></div>
+                    <article class="study right reveal">
+                        <p class="study-year">DCA</p>
+                        <h3>Diploma in Computer Application</h3>
+                        <p>Kerala State Rutronix</p>
+                        <p class="study-when"><svg class="icon" aria-hidden="true">
+                                <use href="#i-award" />
+                            </svg>Certification</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <div class="band" aria-hidden="true">
+            <div></div>
+        </div>
+
+        <section id="contact" class="dark">
+            <div class="inner contact">
+                <div class="reveal">
+                    <h2>Contact</h2>
+                    <p class="lead">Have a website in mind? Send me a message.</p>
+                    <p><svg class="icon" aria-hidden="true">
+                            <use href="#i-mail" />
+                        </svg><a href="mailto:geethusureshk004@gmail.com">geethusureshk004@gmail.com</a></p>
+                    <p><svg class="icon" aria-hidden="true">
+                            <use href="#i-call" />
+                        </svg><a href="tel:+919562244351">+91 95622 44351</a></p>
+                    <p><svg class="icon" aria-hidden="true">
+                            <use href="#i-pin" />
+                        </svg>Trivandrum, Kerala</p>
+                </div>
+                <form id="contact-form" class="reveal">
+                    <label for="name">Your name</label>
+                    <input id="name" required autocomplete="name">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" required></textarea>
+                    <button class="btn btn-lime" type="submit">Open in email app</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-name">Geethu Suresh K</p>
+        <nav>
+            <a href="https://github.com/Geethusuresh093" target="_blank" rel="noopener"><svg class="icon"
+                    aria-hidden="true">
+                    <use href="#i-git" />
+                </svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/geethu-sureshk-7514a3388" target="_blank" rel="noopener"><svg
+                    class="icon" aria-hidden="true">
+                    <use href="#i-user" />
+                </svg>LinkedIn</a>
+            <a href="mailto:geethusureshk004@gmail.com"><svg class="icon" aria-hidden="true">
+                    <use href="#i-mail" />
+                </svg>Email</a>
+            <a href="#home">Back to top</a>
+        </nav>
+        <p class="copy">© 2026. Frontend developer, Trivandrum.</p>
+    </footer>
+
+    <a class="to-top" href="#home" aria-label="Back to top"><svg class="icon" aria-hidden="true">
+            <use href="#i-up" />
+        </svg></a>
+    <div class="toast" role="status"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
